@@ -1,5 +1,5 @@
 {
-  "stand": "2026-12-09 07:44",
+  "stand": "2026-12-10 07:49",
   "tage": [
     {
       "datum": "2026-12-07",
@@ -13,9 +13,9 @@
           "vegetarisch": true,
           "kcal_100g": 108.0,
           "eiweiss_100g": 4.4,
-          "gesundheit": 8,
+          "gesundheit": 7,
           "kcal_portion": 324,
-          "begruendung": "Vollkorn, viel Gemüse, moderate Kalorien"
+          "begruendung": "Gemüse, moderate Kalorien, guter Proteinanteil"
         },
         {
           "kategorie": "Hauptgericht",
@@ -25,9 +25,9 @@
           "vegetarisch": false,
           "kcal_100g": 222.0,
           "eiweiss_100g": 8.5,
-          "gesundheit": 3,
+          "gesundheit": 5,
           "kcal_portion": 666,
-          "begruendung": "Frittierte Pommes, fettreiche Sauce"
+          "begruendung": "Frittierte Pommes, sehr kalorienreich"
         }
       ]
     },
@@ -43,9 +43,9 @@
           "vegetarisch": true,
           "kcal_100g": 80.0,
           "eiweiss_100g": 2.4,
-          "gesundheit": 9,
+          "gesundheit": 8,
           "kcal_portion": 240,
-          "begruendung": "Ballaststoffreich, wenig Fett"
+          "begruendung": "Viel Gemüse, niedrige Kalorien"
         },
         {
           "kategorie": "Hauptgericht",
@@ -55,9 +55,9 @@
           "vegetarisch": true,
           "kcal_100g": 28.0,
           "eiweiss_100g": 0.4,
-          "gesundheit": 2,
+          "gesundheit": 6,
           "kcal_portion": 84,
-          "begruendung": "Sehr kalorienarm, aber kaum Nährstoffe"
+          "begruendung": "Sehr kalorienarm, kaum Nährstoffe"
         },
         {
           "kategorie": "Hauptgericht",
@@ -67,9 +67,9 @@
           "vegetarisch": false,
           "kcal_100g": 127.0,
           "eiweiss_100g": 5.4,
-          "gesundheit": 5,
+          "gesundheit": 7,
           "kcal_portion": 381,
-          "begruendung": "Fisch proteinreich, aber Panade und Remoulade"
+          "begruendung": "Fisch, moderate Kalorien, guter Protein"
         }
       ]
     },
@@ -85,9 +85,9 @@
           "vegetarisch": true,
           "kcal_100g": 88.0,
           "eiweiss_100g": 2.0,
-          "gesundheit": 7,
+          "gesundheit": 8,
           "kcal_portion": 264,
-          "begruendung": "Gemüse, moderate Kalorien, wenig Eiweiß"
+          "begruendung": "Leichte Kartoffeln, viel Gemüse"
         },
         {
           "kategorie": "Hauptgericht",
@@ -97,9 +97,9 @@
           "vegetarisch": false,
           "kcal_100g": 80.0,
           "eiweiss_100g": 1.4,
-          "gesundheit": 6,
+          "gesundheit": 7,
           "kcal_portion": 240,
-          "begruendung": "Fruchtige Salsa, aber wenig Protein"
+          "begruendung": "Gemüse, wenig Protein, moderate Kalorien"
         },
         {
           "kategorie": "Hauptgericht",
@@ -109,9 +109,9 @@
           "vegetarisch": false,
           "kcal_100g": 152.0,
           "eiweiss_100g": 8.0,
-          "gesundheit": 7,
+          "gesundheit": 6,
           "kcal_portion": 456,
-          "begruendung": "Mageres Hähnchen, Tomatensauce, moderate Kohlenhydrate"
+          "begruendung": "Hähnchen, aber Sahnesauce erhöht Kalorien"
         }
       ]
     },
@@ -127,9 +127,9 @@
           "vegetarisch": true,
           "kcal_100g": 138.0,
           "eiweiss_100g": 4.6,
-          "gesundheit": 5,
+          "gesundheit": 6,
           "kcal_portion": 414,
-          "begruendung": "Pesto fettreich, mittlere Eiweißmenge"
+          "begruendung": "Pasta mit Pesto, moderater Kaloriengehalt"
         },
         {
           "kategorie": "Hauptgericht",
@@ -139,9 +139,9 @@
           "vegetarisch": false,
           "kcal_100g": 115.0,
           "eiweiss_100g": 8.7,
-          "gesundheit": 6,
+          "gesundheit": 7,
           "kcal_portion": 345,
-          "begruendung": "Hähnchen gut, aber Sahnesauce und Spätzle"
+          "begruendung": "Hähnchen, Rahmsauce, moderate Kalorien"
         }
       ]
     },
@@ -157,9 +157,9 @@
           "vegetarisch": true,
           "kcal_100g": 121.0,
           "eiweiss_100g": 5.7,
-          "gesundheit": 8,
+          "gesundheit": 7,
           "kcal_portion": 363,
-          "begruendung": "Pflanzliches Protein, moderate Kalorien"
+          "begruendung": "Soja, gutes Protein, moderate Kalorien"
         },
         {
           "kategorie": "Hauptgericht",
@@ -169,9 +169,9 @@
           "vegetarisch": false,
           "kcal_100g": 421.0,
           "eiweiss_100g": 23.5,
-          "gesundheit": 4,
+          "gesundheit": 3,
           "kcal_portion": 1263,
-          "begruendung": "Hoher Fettgehalt, kalorienreiche Chips"
+          "begruendung": "Sehr kalorienreich, frittierte Chips"
         }
       ]
     }
