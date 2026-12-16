@@ -1,5 +1,5 @@
 {
-  "stand": "2026-12-14 08:06",
+  "stand": "2026-12-16 06:43",
   "tage": [
     {
       "datum": "2026-12-14",
@@ -15,7 +15,7 @@
           "eiweiss_100g": 2.9,
           "gesundheit": 7,
           "kcal_portion": 285,
-          "begruendung": "Gemüseanteil, moderate Kalorien"
+          "begruendung": "Gemüseanteil gut, moderate Kalorien"
         },
         {
           "kategorie": "Hauptgericht",
@@ -27,7 +27,7 @@
           "eiweiss_100g": 8.0,
           "gesundheit": 4,
           "kcal_portion": 558,
-          "begruendung": "Kohlenhydratreich, wenig Gemüse"
+          "begruendung": "Hoher Fettgehalt, wenig Gemüse"
         }
       ]
     },
@@ -56,8 +56,8 @@
           "kcal_100g": 125.0,
           "eiweiss_100g": 7.2,
           "gesundheit": 5,
-          "kcal_portion": 500,
-          "begruendung": "Fettreich, aber ausgewogen"
+          "kcal_portion": 375,
+          "begruendung": "Fleisch, aber viel Sauce und Kohlenhydrate"
         },
         {
           "kategorie": "Hauptgericht",
@@ -87,7 +87,7 @@
           "eiweiss_100g": 4.6,
           "gesundheit": 6,
           "kcal_portion": 474,
-          "begruendung": "Tomaten, moderate Kalorien"
+          "begruendung": "Tomatensugo gut, aber kohlenhydratreich"
         },
         {
           "kategorie": "Hauptgericht",
@@ -99,7 +99,7 @@
           "eiweiss_100g": 2.7,
           "gesundheit": 5,
           "kcal_portion": 450,
-          "begruendung": "Frittierte Rollen, Zucker in Sauce"
+          "begruendung": "Frittierte Rollen, süße Sauce"
         },
         {
           "kategorie": "Hauptgericht",
@@ -129,7 +129,7 @@
           "eiweiss_100g": 3.6,
           "gesundheit": 8,
           "kcal_portion": 303,
-          "begruendung": "Vollkorn, wenig Fett"
+          "begruendung": "Vollkorn, Hülsenfrüchte, wenig Fett"
         },
         {
           "kategorie": "Hauptgericht",
@@ -141,7 +141,7 @@
           "eiweiss_100g": 6.9,
           "gesundheit": 5,
           "kcal_portion": 714,
-          "begruendung": "Hohe Kalorien, wenig Protein"
+          "begruendung": "Hohe Kalorien, moderater Proteinanteil"
         },
         {
           "kategorie": "Hauptgericht",
@@ -153,7 +153,7 @@
           "eiweiss_100g": 4.2,
           "gesundheit": 5,
           "kcal_portion": 324,
-          "begruendung": "Fettige Sauce, moderate Protein"
+          "begruendung": "Fleisch und Sahne, mittlere Kalorien"
         }
       ]
     },
@@ -171,7 +171,7 @@
           "eiweiss_100g": 8.2,
           "gesundheit": 7,
           "kcal_portion": 483,
-          "begruendung": "Pflanzliche Proteinquelle"
+          "begruendung": "Pflanzliche Proteinquelle, moderate Kalorien"
         },
         {
           "kategorie": "Hauptgericht",
@@ -181,9 +181,9 @@
           "vegetarisch": false,
           "kcal_100g": 187.0,
           "eiweiss_100g": 6.7,
-          "gesundheit": 5,
+          "gesundheit": 4,
           "kcal_portion": 561,
-          "begruendung": "Panierung, Remoulade erhöht Fett"
+          "begruendung": "Panierung und Remoulade erhöhen Fett"
         }
       ]
     }
