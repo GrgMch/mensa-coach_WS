@@ -1,5 +1,5 @@
 {
-  "stand": "2026-12-16 06:43",
+  "stand": "2026-12-17 06:44",
   "tage": [
     {
       "datum": "2026-12-14",
@@ -15,7 +15,7 @@
           "eiweiss_100g": 2.8,
           "gesundheit": 7,
           "kcal_portion": 312,
-          "begruendung": "Tofu, wenig Fett, moderate Kalorien"
+          "begruendung": "Tofu, wenig Fett, Gemüse"
         },
         {
           "kategorie": "Hauptgericht",
@@ -27,7 +27,7 @@
           "eiweiss_100g": 8.0,
           "gesundheit": 4,
           "kcal_portion": 558,
-          "begruendung": "Hoher Fettgehalt, wenig Gemüse"
+          "begruendung": "Käsig, hoher Fettgehalt"
         }
       ]
     },
@@ -45,7 +45,7 @@
           "eiweiss_100g": 7.6,
           "gesundheit": 8,
           "kcal_portion": 393,
-          "begruendung": "Proteinreich, ballaststoffreich"
+          "begruendung": "Proteinreich, wenig Fett"
         },
         {
           "kategorie": "Hauptgericht",
@@ -56,8 +56,8 @@
           "kcal_100g": 125.0,
           "eiweiss_100g": 7.2,
           "gesundheit": 5,
-          "kcal_portion": 375,
-          "begruendung": "Fleisch, aber viel Sauce und Kohlenhydrate"
+          "kcal_portion": 500,
+          "begruendung": "Fleisch, aber viel Kohlenhydrate"
         },
         {
           "kategorie": "Hauptgericht",
@@ -69,7 +69,7 @@
           "eiweiss_100g": 1.9,
           "gesundheit": 9,
           "kcal_portion": 264,
-          "begruendung": "Low‑Cal, vegane Zutaten"
+          "begruendung": "Leicht, vegane Dip, viel Gemüse"
         }
       ]
     },
@@ -87,7 +87,7 @@
           "eiweiss_100g": 4.6,
           "gesundheit": 6,
           "kcal_portion": 474,
-          "begruendung": "Tomatensugo gut, aber kohlenhydratreich"
+          "begruendung": "Tomatensugo, moderate Kalorien"
         },
         {
           "kategorie": "Hauptgericht",
@@ -99,7 +99,7 @@
           "eiweiss_100g": 2.3,
           "gesundheit": 6,
           "kcal_portion": 288,
-          "begruendung": "Süß, aber milde Kalorien"
+          "begruendung": "Milchreis, Zucker, moderate Kalorien"
         },
         {
           "kategorie": "Hauptgericht",
@@ -109,9 +109,9 @@
           "vegetarisch": false,
           "kcal_100g": 119.0,
           "eiweiss_100g": 4.6,
-          "gesundheit": 5,
+          "gesundheit": 4,
           "kcal_portion": 357,
-          "begruendung": "Wurst und Kartoffeln, mittlerer Fettgehalt"
+          "begruendung": "Wurst, frittierte Kartoffeln"
         }
       ]
     },
@@ -129,7 +129,7 @@
           "eiweiss_100g": 3.6,
           "gesundheit": 8,
           "kcal_portion": 303,
-          "begruendung": "Vollkorn, Hülsenfrüchte, wenig Fett"
+          "begruendung": "Vollkorn, Hülsenfrüchte, ballaststoffreich"
         },
         {
           "kategorie": "Hauptgericht",
@@ -141,7 +141,7 @@
           "eiweiss_100g": 6.9,
           "gesundheit": 5,
           "kcal_portion": 714,
-          "begruendung": "Hohe Kalorien, moderater Proteinanteil"
+          "begruendung": "Hoher Kaloriengehalt, Tofu moderat"
         },
         {
           "kategorie": "Hauptgericht",
@@ -151,9 +151,9 @@
           "vegetarisch": false,
           "kcal_100g": 158.0,
           "eiweiss_100g": 9.5,
-          "gesundheit": 4,
+          "gesundheit": 5,
           "kcal_portion": 474,
-          "begruendung": "Frittierte Wings, hohe Kalorien"
+          "begruendung": "Chicken Wings, fettreich, salat leicht"
         }
       ]
     },
@@ -171,7 +171,7 @@
           "eiweiss_100g": 8.2,
           "gesundheit": 7,
           "kcal_portion": 483,
-          "begruendung": "Pflanzliche Proteinquelle, moderate Kalorien"
+          "begruendung": "Sojabolognese, proteinreich"
         },
         {
           "kategorie": "Hauptgericht",
@@ -181,9 +181,9 @@
           "vegetarisch": false,
           "kcal_100g": 179.0,
           "eiweiss_100g": 6.2,
-          "gesundheit": 5,
+          "gesundheit": 4,
           "kcal_portion": 537,
-          "begruendung": "Panierte Fischstäbchen, Remoulade erhöht Fett"
+          "begruendung": "Panierte Fischstäbchen, Remoulade"
         }
       ]
     }
