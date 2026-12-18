@@ -1,5 +1,5 @@
 {
-  "stand": "2026-12-17 06:44",
+  "stand": "2026-12-18 06:44",
   "tage": [
     {
       "datum": "2026-12-14",
@@ -15,7 +15,7 @@
           "eiweiss_100g": 2.9,
           "gesundheit": 7,
           "kcal_portion": 285,
-          "begruendung": "Gemüse reich, moderate Kalorien"
+          "begruendung": "Viel Gemüse, moderate Kalorien, wenig Protein"
         },
         {
           "kategorie": "Hauptgericht",
@@ -27,7 +27,7 @@
           "eiweiss_100g": 8.0,
           "gesundheit": 4,
           "kcal_portion": 558,
-          "begruendung": "Käsig, hoher Fettgehalt"
+          "begruendung": "Kohlenhydratreich, viel Käse, wenig Gemüse"
         }
       ]
     },
@@ -45,7 +45,7 @@
           "eiweiss_100g": 7.6,
           "gesundheit": 8,
           "kcal_portion": 393,
-          "begruendung": "Proteinreich, wenig Fett"
+          "begruendung": "Pflanzlich, gutes Protein, moderate Kalorien"
         },
         {
           "kategorie": "Hauptgericht",
@@ -57,7 +57,7 @@
           "eiweiss_100g": 7.2,
           "gesundheit": 5,
           "kcal_portion": 500,
-          "begruendung": "Fleisch, aber viel Kohlenhydrate"
+          "begruendung": "Fettreich, aber Gemüse und Kohlenhydrate"
         },
         {
           "kategorie": "Hauptgericht",
@@ -69,7 +69,7 @@
           "eiweiss_100g": 1.9,
           "gesundheit": 9,
           "kcal_portion": 264,
-          "begruendung": "Leicht, vegane Dip, viel Gemüse"
+          "begruendung": "Low‑Cal, vegane Dip, viel Salat"
         }
       ]
     },
@@ -87,7 +87,7 @@
           "eiweiss_100g": 4.6,
           "gesundheit": 6,
           "kcal_portion": 474,
-          "begruendung": "Tomatensugo, moderate Kalorien"
+          "begruendung": "Tomatensugo, wenig Protein, mittlere Kalorien"
         },
         {
           "kategorie": "Hauptgericht",
@@ -99,7 +99,7 @@
           "eiweiss_100g": 2.7,
           "gesundheit": 5,
           "kcal_portion": 450,
-          "begruendung": "Frittierte Rollen, süße Sauce"
+          "begruendung": "Frittierte Rollen, süße Sauce, wenig Protein"
         },
         {
           "kategorie": "Hauptgericht",
@@ -111,7 +111,7 @@
           "eiweiss_100g": 10.4,
           "gesundheit": 6,
           "kcal_portion": 381,
-          "begruendung": "Protein, aber fettreich"
+          "begruendung": "Gutes Protein, aber fettreiches Fleisch"
         }
       ]
     },
@@ -129,7 +129,7 @@
           "eiweiss_100g": 3.6,
           "gesundheit": 8,
           "kcal_portion": 303,
-          "begruendung": "Vollkorn, Hülsenfrüchte, ballaststoffreich"
+          "begruendung": "Vollkorn, Hülsenfrüchte, moderate Kalorien"
         },
         {
           "kategorie": "Hauptgericht",
@@ -141,7 +141,7 @@
           "eiweiss_100g": 6.9,
           "gesundheit": 5,
           "kcal_portion": 714,
-          "begruendung": "Hoher Kaloriengehalt, Tofu moderat"
+          "begruendung": "Hohe Kalorien, moderates Protein, vegane Tofu"
         },
         {
           "kategorie": "Hauptgericht",
@@ -153,7 +153,7 @@
           "eiweiss_100g": 4.2,
           "gesundheit": 5,
           "kcal_portion": 324,
-          "begruendung": "Fleisch, Rahmsauce, süß"
+          "begruendung": "Fettreiche Sauce, mittleres Protein"
         }
       ]
     },
@@ -163,15 +163,15 @@
       "gerichte": [
         {
           "kategorie": "Veganer Renner",
-          "name": "Spaghetti mit Sojabolognese",
+          "name": "Kartoffel-Gemüse-Pfanne",
           "preis_studierende": 2.99,
-          "vegan": true,
-          "vegetarisch": true,
-          "kcal_100g": 161.0,
-          "eiweiss_100g": 8.2,
-          "gesundheit": 7,
-          "kcal_portion": 483,
-          "begruendung": "Sojabolognese, proteinreich"
+          "vegan": false,
+          "vegetarisch": false,
+          "kcal_100g": 61.0,
+          "eiweiss_100g": 2.2,
+          "gesundheit": 9,
+          "kcal_portion": 183,
+          "begruendung": "Sehr low‑Cal, viel Gemüse, wenig Protein"
         },
         {
           "kategorie": "Hauptgericht",
@@ -181,9 +181,9 @@
           "vegetarisch": false,
           "kcal_100g": 187.0,
           "eiweiss_100g": 6.7,
-          "gesundheit": 4,
+          "gesundheit": 5,
           "kcal_portion": 561,
-          "begruendung": "Panierte Fisch, Remoulade, kalorienreich"
+          "begruendung": "Panierte Fisch, Remoulade, hoher Fettgehalt"
         }
       ]
     }
