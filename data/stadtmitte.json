@@ -1,191 +1,80 @@
 {
-  "stand": "2026-12-18 06:44",
+  "stand": "2026-12-21 06:59",
   "tage": [
     {
-      "datum": "2026-12-14",
+      "datum": "2026-12-21",
       "wochentag": "Montag",
       "gerichte": [
         {
           "kategorie": "Veganer Renner",
-          "name": "Hirsecurry-Pfanne mit Soja-Würzdip",
+          "name": "Gnocchi mit Tomatensauce und Rucolagarnitur",
           "preis_studierende": 2.99,
           "vegan": true,
           "vegetarisch": true,
-          "kcal_100g": 104.0,
-          "eiweiss_100g": 2.8,
-          "gesundheit": 7,
-          "kcal_portion": 312,
-          "begruendung": "Vegan, moderate Kalorien, wenig Protein"
+          "kcal_100g": 129.0,
+          "eiweiss_100g": 3.2,
+          "gesundheit": 6,
+          "kcal_portion": 387,
+          "begruendung": "Mäßig kalorienreich, wenig Protein, aber Gemüse"
         },
         {
           "kategorie": "Hauptgericht",
-          "name": "Allgäuer Käsespätzle mit Zwiebelschmelze",
-          "preis_studierende": 4.5,
+          "name": "5 Mini Nürnberger Bratwürste mit Bratensauce mit Sauerkraut und Kartoffelpüree",
+          "preis_studierende": 5.2,
           "vegan": false,
-          "vegetarisch": true,
-          "kcal_100g": 186.0,
-          "eiweiss_100g": 8.0,
-          "gesundheit": 4,
-          "kcal_portion": 558,
-          "begruendung": "Kohlenhydratreich, viel Käse, wenig Gemüse"
+          "vegetarisch": false,
+          "kcal_100g": 95.0,
+          "eiweiss_100g": 4.7,
+          "gesundheit": 5,
+          "kcal_portion": 285,
+          "begruendung": "Mini-Würste, verarbeitet, moderate Kalorien, wenig Protein"
         }
       ]
     },
     {
-      "datum": "2026-12-15",
+      "datum": "2026-12-22",
       "wochentag": "Dienstag",
       "gerichte": [
         {
           "kategorie": "Veganer Renner",
-          "name": "Chili sin Carne und Reis",
+          "name": "Blumenkohl-Kartoffel-Curry und Reis",
           "preis_studierende": 2.99,
-          "vegan": true,
-          "vegetarisch": true,
-          "kcal_100g": 131.0,
-          "eiweiss_100g": 7.6,
-          "gesundheit": 8,
-          "kcal_portion": 393,
-          "begruendung": "Pflanzlich, gutes Protein, moderate Kalorien"
-        },
-        {
-          "kategorie": "Hauptgericht",
-          "name": "Schweinebraten mit Bratensauce , Rotkraut und Kartoffelknödel",
-          "preis_studierende": 5.4,
-          "vegan": false,
-          "vegetarisch": false,
-          "kcal_100g": 125.0,
-          "eiweiss_100g": 7.2,
-          "gesundheit": 5,
-          "kcal_portion": 500,
-          "begruendung": "Fettreich, aber Gemüse und Kohlenhydrate"
-        },
-        {
-          "kategorie": "Hauptgericht",
-          "name": "Ofenkartoffel mit veganem Sour Creme Dip und Salat",
-          "preis_studierende": 3.8,
           "vegan": true,
           "vegetarisch": true,
           "kcal_100g": 88.0,
-          "eiweiss_100g": 1.9,
-          "gesundheit": 9,
-          "kcal_portion": 264,
-          "begruendung": "Low‑Cal, vegane Dip, viel Salat"
-        }
-      ]
-    },
-    {
-      "datum": "2026-12-16",
-      "wochentag": "Mittwoch",
-      "gerichte": [
-        {
-          "kategorie": "Veganer Renner",
-          "name": "Penne an Tomatensugo mit Kräutern",
-          "preis_studierende": 2.99,
-          "vegan": true,
-          "vegetarisch": true,
-          "kcal_100g": 158.0,
-          "eiweiss_100g": 4.6,
-          "gesundheit": 6,
-          "kcal_portion": 474,
-          "begruendung": "Tomatensugo, wenig Protein, mittlere Kalorien"
-        },
-        {
-          "kategorie": "Hauptgericht",
-          "name": "Milchreis mit Apfelmus und Zimt Zucker",
-          "preis_studierende": 3.1,
-          "vegan": false,
-          "vegetarisch": true,
-          "kcal_100g": 96.0,
-          "eiweiss_100g": 2.3,
-          "gesundheit": 4,
-          "kcal_portion": 288,
-          "begruendung": "Zuckerhaltig, wenig Protein, mittlere Kalorien"
-        },
-        {
-          "kategorie": "Hauptgericht",
-          "name": "Wurstgulasch mit Risoleekartoffeln",
-          "preis_studierende": 4.6,
-          "vegan": false,
-          "vegetarisch": false,
-          "kcal_100g": 119.0,
-          "eiweiss_100g": 4.6,
-          "gesundheit": 5,
-          "kcal_portion": 357,
-          "begruendung": "Fleischgulasch, mittlere Kalorien, wenig Gemüse"
-        }
-      ]
-    },
-    {
-      "datum": "2026-12-17",
-      "wochentag": "Donnerstag",
-      "gerichte": [
-        {
-          "kategorie": "Veganer Renner",
-          "name": "Grünkernragout mit Kichererbsen und Dinkelvollkornbrötchen",
-          "preis_studierende": 2.99,
-          "vegan": true,
-          "vegetarisch": true,
-          "kcal_100g": 101.0,
-          "eiweiss_100g": 3.6,
+          "eiweiss_100g": 2.0,
           "gesundheit": 8,
-          "kcal_portion": 303,
-          "begruendung": "Vollkorn, Hülsenfrüchte, moderate Kalorien"
+          "kcal_portion": 264,
+          "begruendung": "Low-Calorie, veganes Curry, wenig Protein"
         },
         {
           "kategorie": "Hauptgericht",
-          "name": "Gnocchi- Gemüsepfanne mit mariniertem Tofu und Tomatensauce",
-          "preis_studierende": 4.2,
-          "vegan": true,
-          "vegetarisch": true,
-          "kcal_100g": 238.0,
-          "eiweiss_100g": 6.9,
-          "gesundheit": 5,
-          "kcal_portion": 714,
-          "begruendung": "Hohe Kalorien, moderates Protein, vegane Tofu"
-        },
-        {
-          "kategorie": "Hauptgericht",
-          "name": "Scharfe Chicken Wings mit Farmersalat und Country Potatoes",
-          "preis_studierende": 5.8,
-          "vegan": false,
-          "vegetarisch": false,
-          "kcal_100g": 158.0,
-          "eiweiss_100g": 9.5,
-          "gesundheit": 4,
-          "kcal_portion": 474,
-          "begruendung": "Frittierte Wings, hohe Kalorien, gutes Protein"
-        }
-      ]
-    },
-    {
-      "datum": "2026-12-18",
-      "wochentag": "Freitag",
-      "gerichte": [
-        {
-          "kategorie": "Veganer Renner",
-          "name": "Spaghetti mit Sojabolognese",
-          "preis_studierende": 2.99,
-          "vegan": true,
-          "vegetarisch": true,
-          "kcal_100g": 161.0,
-          "eiweiss_100g": 8.2,
-          "gesundheit": 7,
-          "kcal_portion": 483,
-          "begruendung": "Pflanzliche Bolognese, gutes Protein, moderate Kalorien"
-        },
-        {
-          "kategorie": "Hauptgericht",
-          "name": "Fischstäbchen mit Remouladensauce und Salzkartoffeln",
+          "name": "Gebackener Fleischkäse an Bratensauce mit grobem Senf und Kartoffelsalat",
           "preis_studierende": 4.9,
           "vegan": false,
           "vegetarisch": false,
-          "kcal_100g": 179.0,
-          "eiweiss_100g": 6.2,
+          "kcal_100g": 131.0,
+          "eiweiss_100g": 5.6,
           "gesundheit": 5,
-          "kcal_portion": 537,
-          "begruendung": "Panierte Fischstäbchen, Remoulade, hoher Fettgehalt"
+          "kcal_portion": 393,
+          "begruendung": "Verarbeitetes Fleisch, moderate Kalorien, mittleres Protein"
         }
       ]
+    },
+    {
+      "datum": "2026-12-23",
+      "wochentag": "Mittwoch",
+      "gerichte": []
+    },
+    {
+      "datum": "2026-12-24",
+      "wochentag": "Donnerstag",
+      "gerichte": []
+    },
+    {
+      "datum": "2026-12-25",
+      "wochentag": "Freitag",
+      "gerichte": []
     }
   ]
 }
