@@ -1,5 +1,5 @@
 {
-  "stand": "2026-12-21 06:59",
+  "stand": "2026-12-22 13:35",
   "tage": [
     {
       "datum": "2026-12-21",
@@ -13,9 +13,9 @@
           "vegetarisch": true,
           "kcal_100g": 129.0,
           "eiweiss_100g": 3.2,
-          "gesundheit": 6,
+          "gesundheit": 5,
           "kcal_portion": 387,
-          "begruendung": "Mäßig kalorienreich, wenig Protein, aber Gemüse"
+          "begruendung": "Mäßig kalorienreich, wenig Protein"
         },
         {
           "kategorie": "Hauptgericht",
@@ -27,7 +27,7 @@
           "eiweiss_100g": 6.6,
           "gesundheit": 7,
           "kcal_portion": 444,
-          "begruendung": "Guter Eiweißanteil, aber relativ kalorienreich"
+          "begruendung": "Guter Eiweißgehalt, etwas kalorienreich"
         }
       ]
     },
@@ -43,9 +43,9 @@
           "vegetarisch": true,
           "kcal_100g": 88.0,
           "eiweiss_100g": 2.0,
-          "gesundheit": 8,
+          "gesundheit": 6,
           "kcal_portion": 264,
-          "begruendung": "Low-Calorie, veganes Curry, wenig Protein"
+          "begruendung": "Low-Cal, wenig Protein, aber ausgewogen"
         },
         {
           "kategorie": "Hauptgericht",
@@ -57,7 +57,7 @@
           "eiweiss_100g": 5.6,
           "gesundheit": 5,
           "kcal_portion": 393,
-          "begruendung": "Verarbeitetes Fleisch, moderate Kalorien, mittleres Protein"
+          "begruendung": "Verarbeitetes Fleisch, moderater Kalorienwert"
         }
       ]
     },
