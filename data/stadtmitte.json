@@ -1,78 +1,28 @@
 {
-  "stand": "2026-12-25 13:04",
+  "stand": "2026-12-28 15:05",
   "tage": [
     {
-      "datum": "2026-12-21",
+      "datum": "2026-12-28",
       "wochentag": "Montag",
-      "gerichte": [
-        {
-          "kategorie": "Veganer Renner",
-          "name": "Gnocchi mit Tomatensauce und Rucolagarnitur",
-          "preis_studierende": 2.99,
-          "vegan": true,
-          "vegetarisch": true,
-          "kcal_100g": 129.0,
-          "eiweiss_100g": 3.2,
-          "gesundheit": 6,
-          "kcal_portion": 387,
-          "begruendung": "Mäßige Kalorien, wenig Protein, aber Gemüseanteil"
-        },
-        {
-          "kategorie": "Hauptgericht",
-          "name": "5 Mini Nürnberger Bratwürste mit Bratensauce mit Sauerkraut und Kartoffelpüree",
-          "preis_studierende": 5.2,
-          "vegan": false,
-          "vegetarisch": false,
-          "kcal_100g": 95.0,
-          "eiweiss_100g": 4.7,
-          "gesundheit": 5,
-          "kcal_portion": 285,
-          "begruendung": "Wurstwaren, wenig Protein, moderate Kalorien"
-        }
-      ]
+      "gerichte": []
     },
     {
-      "datum": "2026-12-22",
+      "datum": "2026-12-29",
       "wochentag": "Dienstag",
-      "gerichte": [
-        {
-          "kategorie": "Veganer Renner",
-          "name": "Blumenkohl-Kartoffel-Curry und Reis",
-          "preis_studierende": 2.99,
-          "vegan": true,
-          "vegetarisch": true,
-          "kcal_100g": 88.0,
-          "eiweiss_100g": 2.0,
-          "gesundheit": 7,
-          "kcal_portion": 264,
-          "begruendung": "Niedrige Kalorien, wenig Protein, veganes Curry"
-        },
-        {
-          "kategorie": "Hauptgericht",
-          "name": "Gebackener Fleischkäse an Bratensauce mit grobem Senf und Kartoffelsalat",
-          "preis_studierende": 4.9,
-          "vegan": false,
-          "vegetarisch": false,
-          "kcal_100g": 131.0,
-          "eiweiss_100g": 5.6,
-          "gesundheit": 5,
-          "kcal_portion": 393,
-          "begruendung": "Verarbeitetes Fleisch, moderate Kalorien, mittleres Protein"
-        }
-      ]
+      "gerichte": []
     },
     {
-      "datum": "2026-12-23",
+      "datum": "2026-12-30",
       "wochentag": "Mittwoch",
       "gerichte": []
     },
     {
-      "datum": "2026-12-24",
+      "datum": "2026-12-31",
       "wochentag": "Donnerstag",
       "gerichte": []
     },
     {
-      "datum": "2026-12-25",
+      "datum": "2027-01-01",
       "wochentag": "Freitag",
       "gerichte": []
     }
